@@ -1,0 +1,7 @@
+*.mkv
+dist/
+modern-sdk/
+*.dll
+*.exe
+*.whl
+CLAUDE.md

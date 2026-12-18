@@ -1,0 +1,7 @@
+"Label","Test","TargetFps","DepthFps","ColorFps","DroppedDepth","DroppedColor","MaxGapMs","CpuPct1Core","OpenMs","StartMs","FirstFrameMs","StopMs","ColorMBps","OnNvidia"
+"original","Depth NFOV unbinned @30 (no color)","30","30.13","0","0","0","33.3","6","202","179","241","88","0","False"
+"original","Depth WFOV unbinned @15 (no color)","15","15.14","0","0","0","66.7","7","132","241","378","109","0","False"
+"original","NFOV + color 1080p MJPEG @30","30","30.33","30.08","0","0","33.4","9","138","137","647","513","16.9","False"
+"original","NFOV + color 2160p MJPEG @30","30","30.38","30.13","0","0","33.4","8","135","136","658","486","47.3","False"
+"original","NFOV + color 1080p BGRA @30 (CPU decode)","30","30.31","30.06","0","0","33.4","55","132","245","758","510","237.8","False"
+"original","NFOV + color 2160p BGRA @30 (CPU decode)","30","30.51","30.14","1","0","66.9","140","141","189","733","464","953.5","False"

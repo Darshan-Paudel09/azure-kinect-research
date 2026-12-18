@@ -1,0 +1,4 @@
+"Label","Test","PointCloudMs","DepthToColorMs","Errors","CentrePixelXYZmm"
+"original","NFOV 640x576 -> 1080p","0.127","1.249","0","-8,-53,724"
+"original","NFOV 640x576 -> 2160p","0.125","4.142","0","-8,-53,724"
+"original","WFOV 1024x1024 -> 1080p","0.434","1.455","0","-32,40,2756"
