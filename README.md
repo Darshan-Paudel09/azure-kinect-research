@@ -1,6 +1,6 @@
 # Azure Kinect DK research
 
-Independent project: characterizing every sensor on the
+Undergraduate research at Lehigh University: characterizing every sensor on the
 **Azure Kinect DK** and bringing its discontinued software up to date for Windows 11.
 
 - **Sensors:** what each one measures, its modes, range, frame rates, data rates, and how the data
